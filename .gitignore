@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.playwright-cli/
+public/images/src/
+public/images/raw/
+.tmp/
+dist/
+.DS_Store
+*.log

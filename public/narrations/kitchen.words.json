@@ -1,0 +1,122 @@
+{
+  "slug": "kitchen",
+  "modelText": "There is a large pot on the stove. There are many spices in the kitchen. There is some rice in a steel bowl.",
+  "source": "native",
+  "words": [
+    {
+      "w": "There",
+      "start": 0,
+      "end": 0.163
+    },
+    {
+      "w": "is",
+      "start": 0.197,
+      "end": 0.255
+    },
+    {
+      "w": "a",
+      "start": 0.29,
+      "end": 0.313
+    },
+    {
+      "w": "large",
+      "start": 0.36,
+      "end": 0.627
+    },
+    {
+      "w": "pot",
+      "start": 0.673,
+      "end": 0.906
+    },
+    {
+      "w": "on",
+      "start": 0.975,
+      "end": 1.033
+    },
+    {
+      "w": "the",
+      "start": 1.068,
+      "end": 1.138
+    },
+    {
+      "w": "stove.",
+      "start": 1.196,
+      "end": 1.683
+    },
+    {
+      "w": "There",
+      "start": 1.706,
+      "end": 1.834
+    },
+    {
+      "w": "are",
+      "start": 1.857,
+      "end": 1.927
+    },
+    {
+      "w": "many",
+      "start": 1.95,
+      "end": 2.113
+    },
+    {
+      "w": "spices",
+      "start": 2.159,
+      "end": 2.519
+    },
+    {
+      "w": "in",
+      "start": 2.566,
+      "end": 2.612
+    },
+    {
+      "w": "the",
+      "start": 2.647,
+      "end": 2.716
+    },
+    {
+      "w": "kitchen.",
+      "start": 2.763,
+      "end": 3.251
+    },
+    {
+      "w": "There",
+      "start": 3.587,
+      "end": 3.761
+    },
+    {
+      "w": "is",
+      "start": 3.785,
+      "end": 3.843
+    },
+    {
+      "w": "some",
+      "start": 3.877,
+      "end": 4.04
+    },
+    {
+      "w": "rice",
+      "start": 4.098,
+      "end": 4.458
+    },
+    {
+      "w": "in",
+      "start": 4.516,
+      "end": 4.621
+    },
+    {
+      "w": "a",
+      "start": 4.667,
+      "end": 4.69
+    },
+    {
+      "w": "steel",
+      "start": 4.725,
+      "end": 4.969
+    },
+    {
+      "w": "bowl.",
+      "start": 5.015,
+      "end": 5.573
+    }
+  ]
+}

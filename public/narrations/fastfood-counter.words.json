@@ -1,0 +1,152 @@
+{
+  "slug": "fastfood-counter",
+  "modelText": "The workers who are standing behind the counter are wearing uniforms. The man who is serving food is smiling. There is a counter which is full of food packets.",
+  "source": "native",
+  "words": [
+    {
+      "w": "The",
+      "start": 0,
+      "end": 0.116
+    },
+    {
+      "w": "workers",
+      "start": 0.163,
+      "end": 0.488
+    },
+    {
+      "w": "who",
+      "start": 0.511,
+      "end": 0.592
+    },
+    {
+      "w": "are",
+      "start": 0.639,
+      "end": 0.72
+    },
+    {
+      "w": "standing",
+      "start": 0.743,
+      "end": 1.068
+    },
+    {
+      "w": "behind",
+      "start": 1.114,
+      "end": 1.323
+    },
+    {
+      "w": "the",
+      "start": 1.358,
+      "end": 1.428
+    },
+    {
+      "w": "counter",
+      "start": 1.462,
+      "end": 1.846
+    },
+    {
+      "w": "are",
+      "start": 2.182,
+      "end": 2.345
+    },
+    {
+      "w": "wearing",
+      "start": 2.38,
+      "end": 2.647
+    },
+    {
+      "w": "uniforms.",
+      "start": 2.716,
+      "end": 3.517
+    },
+    {
+      "w": "The",
+      "start": 4.516,
+      "end": 4.632
+    },
+    {
+      "w": "man",
+      "start": 4.69,
+      "end": 4.852
+    },
+    {
+      "w": "who",
+      "start": 4.899,
+      "end": 4.98
+    },
+    {
+      "w": "is",
+      "start": 5.038,
+      "end": 5.108
+    },
+    {
+      "w": "serving",
+      "start": 5.166,
+      "end": 5.479
+    },
+    {
+      "w": "food",
+      "start": 5.561,
+      "end": 5.839
+    },
+    {
+      "w": "is",
+      "start": 6.06,
+      "end": 6.222
+    },
+    {
+      "w": "smiling.",
+      "start": 6.269,
+      "end": 7.012
+    },
+    {
+      "w": "There",
+      "start": 7.232,
+      "end": 7.418
+    },
+    {
+      "w": "is",
+      "start": 7.441,
+      "end": 7.499
+    },
+    {
+      "w": "a",
+      "start": 7.546,
+      "end": 7.569
+    },
+    {
+      "w": "counter",
+      "start": 7.627,
+      "end": 7.952
+    },
+    {
+      "w": "which",
+      "start": 7.987,
+      "end": 8.115
+    },
+    {
+      "w": "is",
+      "start": 8.149,
+      "end": 8.207
+    },
+    {
+      "w": "full",
+      "start": 8.242,
+      "end": 8.382
+    },
+    {
+      "w": "of",
+      "start": 8.416,
+      "end": 8.474
+    },
+    {
+      "w": "food",
+      "start": 8.533,
+      "end": 8.73
+    },
+    {
+      "w": "packets.",
+      "start": 8.788,
+      "end": 9.519
+    }
+  ]
+}

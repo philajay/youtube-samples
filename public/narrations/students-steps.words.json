@@ -1,0 +1,107 @@
+{
+  "slug": "students-steps",
+  "modelText": "There are five students on the steps. One girl has a laptop on her lap. The students are sitting together.",
+  "source": "native",
+  "words": [
+    {
+      "w": "There",
+      "start": 0,
+      "end": 0.174
+    },
+    {
+      "w": "are",
+      "start": 0.197,
+      "end": 0.29
+    },
+    {
+      "w": "five",
+      "start": 0.325,
+      "end": 0.592
+    },
+    {
+      "w": "students",
+      "start": 0.639,
+      "end": 1.045
+    },
+    {
+      "w": "on",
+      "start": 1.091,
+      "end": 1.161
+    },
+    {
+      "w": "the",
+      "start": 1.207,
+      "end": 1.277
+    },
+    {
+      "w": "steps.",
+      "start": 1.323,
+      "end": 1.776
+    },
+    {
+      "w": "One",
+      "start": 1.904,
+      "end": 2.101
+    },
+    {
+      "w": "girl",
+      "start": 2.136,
+      "end": 2.333
+    },
+    {
+      "w": "has",
+      "start": 2.38,
+      "end": 2.473
+    },
+    {
+      "w": "a",
+      "start": 2.508,
+      "end": 2.542
+    },
+    {
+      "w": "laptop",
+      "start": 2.589,
+      "end": 2.96
+    },
+    {
+      "w": "on",
+      "start": 3.018,
+      "end": 3.088
+    },
+    {
+      "w": "her",
+      "start": 3.134,
+      "end": 3.204
+    },
+    {
+      "w": "lap.",
+      "start": 3.251,
+      "end": 3.669
+    },
+    {
+      "w": "The",
+      "start": 4.005,
+      "end": 4.121
+    },
+    {
+      "w": "students",
+      "start": 4.168,
+      "end": 4.528
+    },
+    {
+      "w": "are",
+      "start": 4.551,
+      "end": 4.632
+    },
+    {
+      "w": "sitting",
+      "start": 4.655,
+      "end": 4.876
+    },
+    {
+      "w": "together.",
+      "start": 4.922,
+      "end": 5.619
+    }
+  ]
+}

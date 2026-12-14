@@ -1,0 +1,112 @@
+{
+  "slug": "men-motorcycle",
+  "modelText": "Two men rode a motorcycle on a village road. The driver wore a checked shirt. They smiled and enjoyed the ride.",
+  "source": "native",
+  "words": [
+    {
+      "w": "Two",
+      "start": 0,
+      "end": 0.197
+    },
+    {
+      "w": "men",
+      "start": 0.267,
+      "end": 0.522
+    },
+    {
+      "w": "rode",
+      "start": 0.929,
+      "end": 1.161
+    },
+    {
+      "w": "a",
+      "start": 1.184,
+      "end": 1.207
+    },
+    {
+      "w": "motorcycle",
+      "start": 1.253,
+      "end": 1.927
+    },
+    {
+      "w": "on",
+      "start": 1.962,
+      "end": 2.031
+    },
+    {
+      "w": "a",
+      "start": 2.078,
+      "end": 2.101
+    },
+    {
+      "w": "village",
+      "start": 2.147,
+      "end": 2.449
+    },
+    {
+      "w": "road.",
+      "start": 2.496,
+      "end": 2.937
+    },
+    {
+      "w": "The",
+      "start": 3.575,
+      "end": 3.692
+    },
+    {
+      "w": "driver",
+      "start": 3.738,
+      "end": 4.075
+    },
+    {
+      "w": "wore",
+      "start": 4.109,
+      "end": 4.353
+    },
+    {
+      "w": "a",
+      "start": 4.388,
+      "end": 4.423
+    },
+    {
+      "w": "checked",
+      "start": 4.469,
+      "end": 4.736
+    },
+    {
+      "w": "shirt.",
+      "start": 4.771,
+      "end": 5.224
+    },
+    {
+      "w": "They",
+      "start": 5.63,
+      "end": 5.781
+    },
+    {
+      "w": "smiled",
+      "start": 5.828,
+      "end": 6.304
+    },
+    {
+      "w": "and",
+      "start": 6.559,
+      "end": 6.71
+    },
+    {
+      "w": "enjoyed",
+      "start": 6.768,
+      "end": 7.116
+    },
+    {
+      "w": "the",
+      "start": 7.151,
+      "end": 7.221
+    },
+    {
+      "w": "ride.",
+      "start": 7.279,
+      "end": 7.941
+    }
+  ]
+}

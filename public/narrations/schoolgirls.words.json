@@ -1,0 +1,112 @@
+{
+  "slug": "schoolgirls",
+  "modelText": "The girls are walking to school. They are carrying black backpacks. The students are wearing a blue uniform and white socks.",
+  "source": "native",
+  "words": [
+    {
+      "w": "The",
+      "start": 0,
+      "end": 0.104
+    },
+    {
+      "w": "girls",
+      "start": 0.139,
+      "end": 0.337
+    },
+    {
+      "w": "are",
+      "start": 0.36,
+      "end": 0.43
+    },
+    {
+      "w": "walking",
+      "start": 0.453,
+      "end": 0.697
+    },
+    {
+      "w": "to",
+      "start": 0.732,
+      "end": 0.778
+    },
+    {
+      "w": "school.",
+      "start": 0.836,
+      "end": 1.161
+    },
+    {
+      "w": "They",
+      "start": 1.196,
+      "end": 1.324
+    },
+    {
+      "w": "are",
+      "start": 1.347,
+      "end": 1.428
+    },
+    {
+      "w": "carrying",
+      "start": 1.452,
+      "end": 1.719
+    },
+    {
+      "w": "black",
+      "start": 1.788,
+      "end": 2.021
+    },
+    {
+      "w": "backpacks.",
+      "start": 2.09,
+      "end": 2.856
+    },
+    {
+      "w": "The",
+      "start": 3.193,
+      "end": 3.309
+    },
+    {
+      "w": "students",
+      "start": 3.344,
+      "end": 3.681
+    },
+    {
+      "w": "are",
+      "start": 3.716,
+      "end": 3.797
+    },
+    {
+      "w": "wearing",
+      "start": 3.82,
+      "end": 4.087
+    },
+    {
+      "w": "a",
+      "start": 4.122,
+      "end": 4.145
+    },
+    {
+      "w": "blue",
+      "start": 4.192,
+      "end": 4.377
+    },
+    {
+      "w": "uniform",
+      "start": 4.424,
+      "end": 4.877
+    },
+    {
+      "w": "and",
+      "start": 5.062,
+      "end": 5.271
+    },
+    {
+      "w": "white",
+      "start": 5.329,
+      "end": 5.573
+    },
+    {
+      "w": "socks.",
+      "start": 5.608,
+      "end": 6.363
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+[
+  {
+    "id": "kitchen",
+    "slug": "kitchen",
+    "imageRef": "/images/kitchen.jpg",
+    "prompt": "Describe the picture in 2-3 sentences.",
+    "targetGrammar": ["there is / there are"],
+    "placeholder": false,
+    "reference": [
+      { "text": "There is a large pot on the stove.", "structure": "there is + singular noun + place" },
+      { "text": "There are many spices in the kitchen.", "structure": "there are + plural noun + place" },
+      { "text": "There is some rice in a steel bowl.", "structure": "there is + uncountable noun + place" }
+    ]
+  },
+  {
+    "id": "students-steps",
+    "slug": "students-steps",
+    "imageRef": "/images/students-steps.jpg",
+    "prompt": "Describe the picture in 2-3 sentences.",
+    "targetGrammar": ["have / has"],
+    "placeholder": false,
+    "reference": [
+      { "text": "There are five students on the steps.", "structure": "there are + plural noun + place" },
+      { "text": "One girl has a laptop on her lap.", "structure": "has + object + place" },
+      { "text": "The students are sitting together.", "structure": "present continuous (plural)" }
+    ]
+  },
+  {
+    "id": "metro-platform",
+    "slug": "metro-platform",
+    "imageRef": "/images/metro-platform.jpg",
+    "prompt": "Describe the picture in 2-3 sentences.",
+    "targetGrammar": ["prepositions of place (at, on, above)"],
+    "placeholder": false,
+    "reference": [
+      { "text": "A train is standing at the platform.", "structure": "at + place" },
+      { "text": "People are walking on the platform.", "structure": "on + place" },
+      { "text": "A big clock hangs above the platform.", "structure": "above + place" }
+    ]
+  },
+  {
+    "id": "boy-phone",
+    "slug": "boy-phone",
+    "imageRef": "/images/boy-phone.jpg",
+    "prompt": "Describe the picture in 2-3 sentences.",
+    "targetGrammar": ["present continuous (singular)"],
+    "placeholder": false,
+    "reference": [
+      { "text": "A boy is sitting on a white chair.", "structure": "present continuous (singular)" },
+      { "text": "He is looking at his phone.", "structure": "present continuous (singular)" },
+      { "text": "He is holding the phone with both hands.", "structure": "present continuous (singular)" }
+    ]
+  },
+  {
+    "id": "boys-shop",
+    "slug": "boys-shop",
+    "imageRef": "/images/boys-shop.jpg",
+    "prompt": "Describe the picture in 2-3 sentences.",
+    "targetGrammar": ["present continuous (plural)"],
+    "placeholder": false,
+    "reference": [
+      { "text": "Two boys are sitting on the steps.", "structure": "present continuous (plural)" },
+      { "text": "They are smiling at each other.", "structure": "present continuous (plural)" },
+      { "text": "One boy is eating something.", "structure": "present continuous (singular)" }
+    ]
+  },
+  {
+    "id": "schoolgirls",
+    "slug": "schoolgirls",
+    "imageRef": "/images/schoolgirls.jpg",
+    "prompt": "Describe the picture in 2-3 sentences.",
+    "targetGrammar": ["articles (a / an / the)"],
+    "placeholder": false,
+    "reference": [
+      { "text": "The girls are walking to school.", "structure": "the + plural noun" },
+      { "text": "They are carrying black backpacks.", "structure": "zero article + plural noun" },
+      { "text": "The students are wearing a blue uniform and white socks.", "structure": "a + singular noun" }
+    ]
+  },
+  {
+    "id": "crowded-bus",
+    "slug": "crowded-bus",
+    "imageRef": "/images/crowded-bus.jpg",
+    "prompt": "Describe the picture in 2-3 sentences.",
+    "targetGrammar": ["quantifiers (many, some, a lot of)"],
+    "placeholder": true,
+    "reference": [
+      { "text": "There are many people in the bus.", "structure": "many + plural noun" },
+      { "text": "Some passengers are sitting quietly.", "structure": "some + plural noun" },
+      { "text": "A lot of people are travelling today.", "structure": "a lot of + plural noun" }
+    ]
+  },
+  {
+    "id": "men-motorcycle",
+    "slug": "men-motorcycle",
+    "imageRef": "/images/men-motorcycle.jpg",
+    "prompt": "Describe the picture in 2-3 sentences.",
+    "targetGrammar": ["past simple"],
+    "placeholder": false,
+    "reference": [
+      { "text": "Two men rode a motorcycle on a village road.", "structure": "past simple (irregular)" },
+      { "text": "The driver wore a checked shirt.", "structure": "past simple (irregular)" },
+      { "text": "They smiled and enjoyed the ride.", "structure": "past simple (regular)" }
+    ]
+  },
+  {
+    "id": "boys-football",
+    "slug": "boys-football",
+    "imageRef": "/images/boys-football.jpg",
+    "prompt": "Describe the picture in 2-3 sentences.",
+    "targetGrammar": ["past continuous"],
+    "placeholder": false,
+    "reference": [
+      { "text": "Two boys were playing football on a field.", "structure": "was/were + -ing" },
+      { "text": "One boy was kicking the ball.", "structure": "was + -ing" },
+      { "text": "The other boy was running behind him.", "structure": "was + -ing" }
+    ]
+  },
+  {
+    "id": "fastfood-counter",
+    "slug": "fastfood-counter",
+    "imageRef": "/images/fastfood-counter.jpg",
+    "prompt": "Describe the picture in 2-3 sentences.",
+    "targetGrammar": ["relative clauses (who / which)"],
+    "placeholder": true,
+    "reference": [
+      { "text": "The workers who are standing behind the counter are wearing uniforms.", "structure": "who + relative clause" },
+      { "text": "The man who is serving food is smiling.", "structure": "who + relative clause" },
+      { "text": "There is a counter which is full of food packets.", "structure": "which + relative clause" }
+    ]
+  }
+]

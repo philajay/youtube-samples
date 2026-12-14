@@ -1,0 +1,112 @@
+{
+  "slug": "boys-football",
+  "modelText": "Two boys were playing football on a field. One boy was kicking the ball. The other boy was running behind him.",
+  "source": "native",
+  "words": [
+    {
+      "w": "Two",
+      "start": 0,
+      "end": 0.197
+    },
+    {
+      "w": "boys",
+      "start": 0.267,
+      "end": 0.522
+    },
+    {
+      "w": "were",
+      "start": 0.569,
+      "end": 0.685
+    },
+    {
+      "w": "playing",
+      "start": 0.708,
+      "end": 0.929
+    },
+    {
+      "w": "football",
+      "start": 0.975,
+      "end": 1.347
+    },
+    {
+      "w": "on",
+      "start": 1.393,
+      "end": 1.451
+    },
+    {
+      "w": "a",
+      "start": 1.486,
+      "end": 1.509
+    },
+    {
+      "w": "field.",
+      "start": 1.568,
+      "end": 1.997
+    },
+    {
+      "w": "One",
+      "start": 2.253,
+      "end": 2.462
+    },
+    {
+      "w": "boy",
+      "start": 2.496,
+      "end": 2.659
+    },
+    {
+      "w": "was",
+      "start": 2.705,
+      "end": 2.81
+    },
+    {
+      "w": "kicking",
+      "start": 2.891,
+      "end": 3.193
+    },
+    {
+      "w": "the",
+      "start": 3.239,
+      "end": 3.309
+    },
+    {
+      "w": "ball.",
+      "start": 3.355,
+      "end": 3.75
+    },
+    {
+      "w": "The",
+      "start": 3.936,
+      "end": 4.052
+    },
+    {
+      "w": "other",
+      "start": 4.11,
+      "end": 4.284
+    },
+    {
+      "w": "boy",
+      "start": 4.331,
+      "end": 4.586
+    },
+    {
+      "w": "was",
+      "start": 4.749,
+      "end": 4.888
+    },
+    {
+      "w": "running",
+      "start": 4.969,
+      "end": 5.213
+    },
+    {
+      "w": "behind",
+      "start": 5.283,
+      "end": 5.643
+    },
+    {
+      "w": "him.",
+      "start": 5.724,
+      "end": 6.13
+    }
+  ]
+}

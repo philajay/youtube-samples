@@ -1,0 +1,107 @@
+{
+  "slug": "metro-platform",
+  "modelText": "A train is standing at the platform. People are walking on the platform. A big clock hangs above the platform.",
+  "source": "native",
+  "words": [
+    {
+      "w": "A",
+      "start": 0,
+      "end": 0.081
+    },
+    {
+      "w": "train",
+      "start": 0.163,
+      "end": 0.43
+    },
+    {
+      "w": "is",
+      "start": 0.476,
+      "end": 0.534
+    },
+    {
+      "w": "standing",
+      "start": 0.569,
+      "end": 0.894
+    },
+    {
+      "w": "at",
+      "start": 0.929,
+      "end": 1.01
+    },
+    {
+      "w": "the",
+      "start": 1.033,
+      "end": 1.103
+    },
+    {
+      "w": "platform.",
+      "start": 1.126,
+      "end": 1.579
+    },
+    {
+      "w": "People",
+      "start": 1.602,
+      "end": 1.823
+    },
+    {
+      "w": "are",
+      "start": 1.857,
+      "end": 1.927
+    },
+    {
+      "w": "walking",
+      "start": 1.962,
+      "end": 2.24
+    },
+    {
+      "w": "on",
+      "start": 2.275,
+      "end": 2.333
+    },
+    {
+      "w": "the",
+      "start": 2.368,
+      "end": 2.438
+    },
+    {
+      "w": "platform.",
+      "start": 2.461,
+      "end": 3.076
+    },
+    {
+      "w": "A",
+      "start": 3.332,
+      "end": 3.401
+    },
+    {
+      "w": "big",
+      "start": 3.494,
+      "end": 3.645
+    },
+    {
+      "w": "clock",
+      "start": 3.703,
+      "end": 3.947
+    },
+    {
+      "w": "hangs",
+      "start": 4.005,
+      "end": 4.261
+    },
+    {
+      "w": "above",
+      "start": 4.295,
+      "end": 4.504
+    },
+    {
+      "w": "the",
+      "start": 4.528,
+      "end": 4.597
+    },
+    {
+      "w": "platform.",
+      "start": 4.621,
+      "end": 5.387
+    }
+  ]
+}

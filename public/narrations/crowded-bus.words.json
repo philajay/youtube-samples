@@ -1,0 +1,102 @@
+{
+  "slug": "crowded-bus",
+  "modelText": "There are many people in the bus. Some passengers are sitting quietly. A lot of people are travelling today.",
+  "source": "native",
+  "words": [
+    {
+      "w": "There",
+      "start": 0,
+      "end": 0.163
+    },
+    {
+      "w": "are",
+      "start": 0.186,
+      "end": 0.255
+    },
+    {
+      "w": "many",
+      "start": 0.279,
+      "end": 0.441
+    },
+    {
+      "w": "people",
+      "start": 0.499,
+      "end": 0.789
+    },
+    {
+      "w": "in",
+      "start": 0.824,
+      "end": 0.882
+    },
+    {
+      "w": "the",
+      "start": 0.928,
+      "end": 0.998
+    },
+    {
+      "w": "bus.",
+      "start": 1.033,
+      "end": 1.439
+    },
+    {
+      "w": "Some",
+      "start": 1.66,
+      "end": 1.869
+    },
+    {
+      "w": "passengers",
+      "start": 1.904,
+      "end": 2.461
+    },
+    {
+      "w": "are",
+      "start": 2.507,
+      "end": 2.589
+    },
+    {
+      "w": "sitting",
+      "start": 2.612,
+      "end": 2.856
+    },
+    {
+      "w": "quietly.",
+      "start": 2.914,
+      "end": 3.506
+    },
+    {
+      "w": "A",
+      "start": 3.691,
+      "end": 3.761
+    },
+    {
+      "w": "lot",
+      "start": 3.842,
+      "end": 4.005
+    },
+    {
+      "w": "of",
+      "start": 4.04,
+      "end": 4.098
+    },
+    {
+      "w": "people",
+      "start": 4.156,
+      "end": 4.376
+    },
+    {
+      "w": "are",
+      "start": 4.411,
+      "end": 4.493
+    },
+    {
+      "w": "travelling",
+      "start": 4.516,
+      "end": 4.899
+    },
+    {
+      "w": "today.",
+      "start": 4.945,
+      "end": 5.572
+    }
+  ]
+}

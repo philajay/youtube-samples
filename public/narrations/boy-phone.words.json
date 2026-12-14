@@ -1,0 +1,117 @@
+{
+  "slug": "boy-phone",
+  "modelText": "A boy is sitting on a white chair. He is looking at his phone. He is holding the phone with both hands.",
+  "source": "native",
+  "words": [
+    {
+      "w": "A",
+      "start": 0,
+      "end": 0.093
+    },
+    {
+      "w": "boy",
+      "start": 0.174,
+      "end": 0.418
+    },
+    {
+      "w": "is",
+      "start": 0.464,
+      "end": 0.522
+    },
+    {
+      "w": "sitting",
+      "start": 0.569,
+      "end": 0.836
+    },
+    {
+      "w": "on",
+      "start": 0.882,
+      "end": 0.94
+    },
+    {
+      "w": "a",
+      "start": 0.975,
+      "end": 1.022
+    },
+    {
+      "w": "white",
+      "start": 1.068,
+      "end": 1.289
+    },
+    {
+      "w": "chair.",
+      "start": 1.324,
+      "end": 1.719
+    },
+    {
+      "w": "He",
+      "start": 1.939,
+      "end": 2.032
+    },
+    {
+      "w": "is",
+      "start": 2.067,
+      "end": 2.125
+    },
+    {
+      "w": "looking",
+      "start": 2.171,
+      "end": 2.427
+    },
+    {
+      "w": "at",
+      "start": 2.473,
+      "end": 2.531
+    },
+    {
+      "w": "his",
+      "start": 2.578,
+      "end": 2.671
+    },
+    {
+      "w": "phone.",
+      "start": 2.717,
+      "end": 3.216
+    },
+    {
+      "w": "He",
+      "start": 3.681,
+      "end": 3.762
+    },
+    {
+      "w": "is",
+      "start": 3.785,
+      "end": 3.843
+    },
+    {
+      "w": "holding",
+      "start": 3.913,
+      "end": 4.226
+    },
+    {
+      "w": "the",
+      "start": 4.261,
+      "end": 4.331
+    },
+    {
+      "w": "phone",
+      "start": 4.354,
+      "end": 4.575
+    },
+    {
+      "w": "with",
+      "start": 4.598,
+      "end": 4.714
+    },
+    {
+      "w": "both",
+      "start": 4.772,
+      "end": 4.969
+    },
+    {
+      "w": "hands.",
+      "start": 5.027,
+      "end": 5.666
+    }
+  ]
+}

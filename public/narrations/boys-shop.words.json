@@ -1,0 +1,97 @@
+{
+  "slug": "boys-shop",
+  "modelText": "Two boys are sitting on the steps. They are smiling at each other. One boy is eating something.",
+  "source": "native",
+  "words": [
+    {
+      "w": "Two",
+      "start": 0,
+      "end": 0.197
+    },
+    {
+      "w": "boys",
+      "start": 0.267,
+      "end": 0.511
+    },
+    {
+      "w": "are",
+      "start": 0.557,
+      "end": 0.65
+    },
+    {
+      "w": "sitting",
+      "start": 0.673,
+      "end": 0.917
+    },
+    {
+      "w": "on",
+      "start": 0.975,
+      "end": 1.033
+    },
+    {
+      "w": "the",
+      "start": 1.068,
+      "end": 1.138
+    },
+    {
+      "w": "steps.",
+      "start": 1.184,
+      "end": 1.509
+    },
+    {
+      "w": "They",
+      "start": 1.532,
+      "end": 1.637
+    },
+    {
+      "w": "are",
+      "start": 1.672,
+      "end": 1.741
+    },
+    {
+      "w": "smiling",
+      "start": 1.764,
+      "end": 2.113
+    },
+    {
+      "w": "at",
+      "start": 2.159,
+      "end": 2.229
+    },
+    {
+      "w": "each",
+      "start": 2.287,
+      "end": 2.426
+    },
+    {
+      "w": "other.",
+      "start": 2.473,
+      "end": 2.821
+    },
+    {
+      "w": "One",
+      "start": 2.949,
+      "end": 3.134
+    },
+    {
+      "w": "boy",
+      "start": 3.169,
+      "end": 3.332
+    },
+    {
+      "w": "is",
+      "start": 3.367,
+      "end": 3.425
+    },
+    {
+      "w": "eating",
+      "start": 3.494,
+      "end": 3.75
+    },
+    {
+      "w": "something.",
+      "start": 3.808,
+      "end": 4.458
+    }
+  ]
+}
