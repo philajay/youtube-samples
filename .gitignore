@@ -6,6 +6,7 @@ node_modules/
 public/images/src/
 public/images/raw/
 .tmp/
+audition/
 dist/
 .DS_Store
 *.log
