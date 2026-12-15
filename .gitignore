@@ -3,8 +3,8 @@ node_modules/
 .env.*
 !.env.example
 .playwright-cli/
-public/images/src/
-public/images/raw/
+**/public/images/src/
+**/public/images/raw/
 .tmp/
 audition/
 dist/

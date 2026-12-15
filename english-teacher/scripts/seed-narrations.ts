@@ -1,14 +1,18 @@
-import 'dotenv/config';
+import dotenv from 'dotenv';
 import { readFileSync, existsSync } from 'node:fs';
 import { mkdir, writeFile, readFile, unlink } from 'node:fs/promises';
 import { join } from 'node:path';
 import { randomUUID } from 'node:crypto';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
+import { fileURLToPath } from 'node:url';
 import type { Scene, Word } from '../shared/types';
 
+// Shared repo-root .env
+dotenv.config({ path: fileURLToPath(new URL('../../.env', import.meta.url)) });
+
 const execFileAsync = promisify(execFile);
-const ROOT = process.cwd();
+const ROOT = fileURLToPath(new URL('..', import.meta.url));
 const NARR_DIR = join(ROOT, 'public', 'narrations');
 const TMP = join(ROOT, '.tmp');
 
